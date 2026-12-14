@@ -2,8 +2,8 @@
 title: |
   | COMM 3710: Intro to Quantitative Research
 subtitle: |
-  | Lecture: Mondays (9:40 - 11:35 am), GC 5490
-  | Lab: Wednesdays (9:40 - 11:35 am), GC 5490
+  | Lecture: Mondays (9:40 - 11:35 am), PCEB 2030
+  | Lab: Wednesdays (9:40 - 11:35 am), PCEB 2030
   |
   | Professor: Dr. Sara K. Yeo
   | Email: [sara.yeo@utah.edu](mailto:sara.yeo@utah.edu)
@@ -194,4 +194,4 @@ The schedule is tentative. Any changes will be announced on Canvas. Your continu
 The schedule below lists the dates on which assignments will be assigned. Due dates for these can be found on Canvas. In-class assignments will be completed during lecture and lab assignments will be assigned and discussed during lab. For more information, see the [Course Requirements](#sec-requirements).
 :::
 
-![](3710-schedule-F2026.png){fig-width="90%"}
+![](3710-schedule-S2027.png){fig-width="90%"}
