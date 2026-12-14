@@ -191,5 +191,5 @@ Updated mandatory syllabus policies regarding the Americans with Disabilities Ac
 The course schedule can be found on Canvas and is tentative. Any changes will be announced on Canvas. Your continued enrollment in this course constitutes an agreement to abide by the policies and procedures in this syllabus.
 
 ::: callout-note
-The schedule on Canvas lists the dates on which assignments will be assigned. Due dates for these can be found on Canvas. In-class assignments will be completed during lecture and lab assignments will be assigned and discussed during lab. For more information, see the [Course Requirements](#sec-requirements).
+The schedule on Canvas lists the dates on which assignments will be assigned. Due dates for these can be found on Canvas. Lab assignments will be assigned and discussed during lab on Wednesdays. For more information, see the [Course Requirements](#sec-requirements).
 :::
