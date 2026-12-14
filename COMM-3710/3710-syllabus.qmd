@@ -7,7 +7,7 @@ subtitle: |
   |
   | Professor: Dr. Sara K. Yeo
   | Email: [sara.yeo@utah.edu](mailto:sara.yeo@utah.edu)
-  | Virtual Office Hours: [By appointment](https://outlook.office.com/bookwithme/user/98f1ac91631e47eb9f502658b45494f9@umail.utah.edu/meetingtype/SVRwCe7HMUGxuT6WGxi68g2?bookingcode=6a99b2dc-526d-4185-8078-0f5a72d23764&anonymous&ismsaljsauthenabled&ep=mlink)
+  | Virtual Office Hours: By appointment 
 pagetitle: COMM 3710 syllabus
 format:
    pdf:
@@ -88,7 +88,7 @@ Quizzes will open on Tuesday at 12:00 am and are due on Sunday of that week at 1
 
 ## Attendance
 
-Attendance is required for lectures and labs. Out of respect for your instructor and peers, please arrive on time to classes.
+Attendance is required for lectures and labs. Out of respect for your instructor and peers, please arrive on time to classes. If you are more than five (5) minutes late to class, you will be marked absent. Attendance will be taken at the beginning of each lecture and lab. You are allowed **one unexcused absence** for the semester.
 
 ## Lab Assignments
 
@@ -162,7 +162,7 @@ Communication allows us to engage with others and broaden our perspectives. How 
 Academic misconduct will be punished to the fullest extent possible. Anyone found guilty of academic misconduct should expect to fail this course.
 :::
 
-It is expected that students comply with University of Utah policies regarding academic honesty, including but not limited to refraining from cheating, plagiarizing, misrepresenting one's work, and/or inappropriately collaborating. This includes the use of generative artificial intelligence (AI) tools without citation, documentation, or authorization. Students are expected to adhere to the prescribed professional and ethical standards of the profession/discipline for which they are preparing. Any student who engages in academic dishonesty or who violates the professional and ethical standards for their profession/discipline may be subject to academic sanctions as per the University of Utah's Student Code: Policy 6-410: Student Academic Performance, Academic Conduct, and Professional and Ethical Conduct.
+It is expected that students comply with University of Utah policies regarding academic honesty, including but not limited to refraining from cheating, plagiarizing, misrepresenting one's work, and/or inappropriately collaborating. **This includes the use of generative artificial intelligence (AI) tools without citation, documentation, or authorization.** Students are expected to adhere to the prescribed professional and ethical standards of the profession/discipline for which they are preparing. Any student who engages in academic dishonesty or who violates the professional and ethical standards for their profession/discipline may be subject to academic sanctions as per the University of Utah's Student Code: Policy 6-410: Student Academic Performance, Academic Conduct, and Professional and Ethical Conduct.
 
 Plagiarism and cheating are serious offenses and may be punished by failure on an individual assignment, and/or failure in the course. Academic misconduct, according to the University of Utah Student Code:
 
